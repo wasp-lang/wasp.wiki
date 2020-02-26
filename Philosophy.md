@@ -31,5 +31,5 @@ For example, take entity-list. Which config options do we put in compile time, a
 
 If you go back to "Wasp is specification", it starts making sense: if dev is thinking "I need a list that can be toggled as editable or not", then we want to have compile time option "conditionallyEditable" which when set on true will generate component that has prop "editable" which can be set to true or false. If not, component will never have that prop nor code needed to support it. On the other and, if we have "editable" option in compile time set to true, generated component would have code for editing, but will not have prop for toggling it.
 
-
+TODO: Expand and simplify this document.
 
