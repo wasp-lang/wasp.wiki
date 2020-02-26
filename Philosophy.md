@@ -25,7 +25,7 @@ Another example: Instead of reinventing web components, it is probably better to
 ## Compile time vs run time
 When we say compile time, we refer to Wasp, when we say run time, we refer to generated code.
 
-Since we are generating code that looks nice, we also have to think about its maintainability and how it is used in run time! This is not important for the case when user ejects, but also for the case when user uses generated code in custom code that is being used in Wasp.
+Since we are generating code that looks nice, we also have to think about its maintainability and how it is used in run time! This is not only important for the case when user ejects, but also for the case when user uses generated code in custom code that is being used in Wasp.
 
 For example, take entity-list. Which config options do we put in compile time, and which in run time? If we put them all in run time, we end up building a library -> user would not write such code, with so many redundant options. If we put all of them in compile time (Wasp), then in run time you can't change anything, and you might need to. So, it makes sense to put some of them in compile time, some in run time, and some in both! One trick is to also have compile time option that enables certain option in runtime (makes it available).
 
