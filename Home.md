@@ -1,3 +1,0 @@
-[Roadmap](Roadmap)
-
-[Philosophy](Philosophy)
